@@ -21,7 +21,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
 ### ২. Android অ্যাপ
-প্রজেক্টটি এখন সরাসরি Android Studio-তে `android/` ফোল্ডার থেকে খোলা যায়. লোকালে debug APK বানাতে:
+প্রজেক্টটি এখন সরাসরি Android Studio-তে `android/` ফোল্ডার থেকে খোলা যায়. অ্যাপে voice control ও প্রয়োজনীয় permission setup-এর dashboard আছে; voice চালু করতে microphone permission শুধু Start listening চাপার পর চাওয়া হয়. লোকালে debug APK বানাতে:
 ```bash
 cd android
 gradle assembleDebug

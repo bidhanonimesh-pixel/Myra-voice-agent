@@ -2,4 +2,25 @@
 <resources>
     <string name="app_name">OmniPersona AI</string>
     <string name="accessibility_service_description">OmniPersona AI screen interaction service</string>
+    <string name="dashboard_eyebrow">OMNIPERSONA AI</string>
+    <string name="dashboard_title">Your voice,\nyour control.</string>
+    <string name="dashboard_subtitle">A hands-free assistant, ready when you are.</string>
+    <string name="voice_card_eyebrow">VOICE ASSISTANT</string>
+    <string name="voice_status_inactive">Voice is off</string>
+    <string name="voice_status_active">Listening is on</string>
+    <string name="voice_details_inactive">Start voice mode when you are ready to speak.</string>
+    <string name="voice_details_active">Voice mode is running. Tap below to stop listening.</string>
+    <string name="start_listening">Start listening</string>
+    <string name="stop_listening">Stop listening</string>
+    <string name="microphone_permission_needed">Microphone access is needed</string>
+    <string name="microphone_permission_explanation">Allow microphone access, then tap Start listening.</string>
+    <string name="microphone_privacy_note">Microphone is used only while voice mode is on.</string>
+    <string name="setup_heading">QUICK SETUP</string>
+    <string name="overlay_permission_label">Floating orb access</string>
+    <string name="accessibility_label">Accessibility controls</string>
+    <string name="status_access_granted">READY</string>
+    <string name="status_setup_needed">SET UP</string>
+    <string name="overlay_button">Enable floating orb</string>
+    <string name="accessibility_button">Open accessibility settings</string>
+    <string name="keyboard_button">Set up AI keyboard</string>
 </resources>
