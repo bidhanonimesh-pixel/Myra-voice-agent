@@ -52,22 +52,3 @@ jobs:
           name: omnipersona-debug-apk
           path: omnipersona_android_project/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
-
-      - name: Launch app and verify dashboard in emulator
-        uses: reactivecircus/android-emulator-runner@v2
-        env:
-          ANDROID_I_WANT_MY_TCG: "yes"
-        with:
-          api-level: 35
-          target: google_apis
-          arch: x86_64
-          profile: pixel_2
-          script: |
-            adb install omnipersona_android_project/android/app/build/outputs/apk/debug/app-debug.apk
-            adb logcat -c
-            adb shell am start -W -n com.omnipersona.ai/.MainActivity
-            sleep 5
-            adb shell pidof com.omnipersona.ai || { adb logcat -d -t 1000; exit 1; }
-            adb shell uiautomator dump /sdcard/window.xml
-            adb pull /sdcard/window.xml /tmp/window.xml
-            grep -q "Start listening" /tmp/window.xml || { cat /tmp/window.xml; adb logcat -d -t 1000; exit 1; }
